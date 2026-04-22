@@ -1,0 +1,7 @@
+2026-04-22 17:40:47,597 - INFO - Job started
+2026-04-22 17:40:47,599 - INFO - Config loaded + validated (seed: 42, window: 5, version: v1)
+2026-04-22 17:40:47,642 - INFO - Rows loaded: 10000
+2026-04-22 17:40:47,642 - INFO - Computing rolling mean for window 5
+2026-04-22 17:40:47,645 - INFO - Generating signal
+2026-04-22 17:40:47,646 - INFO - Metrics summary: rows_processed=10000, signal_rate=0.503, latency_ms=50
+2026-04-22 17:40:47,647 - INFO - Job end: success
